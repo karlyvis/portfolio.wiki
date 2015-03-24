@@ -1,6 +1,2 @@
-Welcome to the karlyIMD415 wiki!
+Welcome to the Portfolio wiki!
 
-## This is markdown 
-
-- asdfas
-- adsdfa
